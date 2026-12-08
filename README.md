@@ -38,11 +38,11 @@ Plataforma de aprendizaje gamificado construida por **más de 130 estudiantes** 
 
 #### 🛠️ Stack
 
-**Backend:** Java · Spring Boot · Spring Security · Spring Cloud · JPA/Hibernate · C# / .NET
-**Datos y mensajería:** PostgreSQL · Redis · Neo4j · Kafka · Flyway · SQL Server
-**Frontend:** Angular · TypeScript · Tailwind CSS · three.js
-**Calidad y DevOps:** JUnit · Cucumber · Testcontainers · Docker · GitHub Actions · Railway
-**IA aplicada:** Claude Code · MCP · agentes y skills propias
+- **Backend:** Java · Spring Boot · Spring Security · Spring Cloud · JPA/Hibernate · C# / .NET
+- **Datos y mensajería:** PostgreSQL · Redis · Neo4j · Kafka · Flyway · SQL Server
+- **Frontend:** Angular · TypeScript · Tailwind CSS · three.js
+- **Calidad y DevOps:** JUnit · Cucumber · Testcontainers · Docker · GitHub Actions · Railway
+- **IA aplicada:** Claude Code · MCP · agentes y skills propias
 
 #### 🤖 Cómo trabajo con IA
 
