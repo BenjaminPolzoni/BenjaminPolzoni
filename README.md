@@ -11,6 +11,8 @@ Córdoba, Argentina · Remoto o con mudanza · [LinkedIn](https://www.linkedin.c
 
 **La Pelu! · [SoftZoni](https://github.com/SoftZoni)** — SaaS multi-tenant de gestión para peluquerías, **en producción con un cliente real**. Lo diseño, desarrollo y opero como único desarrollador. *(Repo privado: es código de un cliente.)*
 
+🔗 **En producción:** [walterluqueestilistas.softzoni.com](https://walterluqueestilistas.softzoni.com) — sitio y reservas online de Walter Luque Estilistas (Córdoba).
+
 - Un schema de PostgreSQL por cliente, migraciones Flyway por tenant y feature flags por cliente.
 - Java 21 + Spring Boot 3: JWT con roles, rate limiting, WebSocket/STOMP, colas con Redis, recordatorios por WhatsApp.
 - Caja con cierres y PDFs, comisiones, inventario, métricas de retención.
